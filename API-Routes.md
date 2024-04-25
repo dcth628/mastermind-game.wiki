@@ -3,9 +3,7 @@
 
 ## USER AUTHENTICATION/AUTHORIZATION
 
-### All endpoints that require authentication
-
-All endpoints that require a current user to be logged in.
+### All endpoints that require a current user to be logged in.
 
 * Request: endpoints that require authentication
 * Error Response: Require authentication
@@ -37,46 +35,6 @@ correct role(s) or permission(s).
     {
       "message": "Forbidden",
       "statusCode": 403
-    }
-    ```
-
-### Get the Current User
-
-Returns the information about the current user that is logged in.
-
-* Require Authentication: true
-* Request
-  * Method: GET
-  * URL: /api/session
-  * Body: none
-
-* Successful Response when there is a logged in user
-  * Status Code: 200
-  * Headers:
-    * Content-Type: application/json
-  * Body:
-
-    ```json
-    {
-      "user": {
-        "id": 1,
-        "firstName": "John",
-        "lastName": "Smith",
-        "email": "john.smith@gmail.com",
-        "username": "JohnSmith"
-      }
-    }
-    ```
-
-* Successful Response when there is no logged in user
-  * Status Code: 200
-  * Headers:
-    * Content-Type: application/json
-  * Body:
-
-    ```json
-    {
-      "user": null
     }
     ```
 
@@ -244,7 +202,7 @@ user's information.
 
 ## Game Rule
 
-### Get Random Number and add new game to database
+### Get a Random Number and add a new game to the database
 
 Return 4 digits of a random number
 
@@ -275,9 +233,9 @@ Return 4 digits of a random number
     }
     ```
 
-### Check the input and add result to guess database
+### Check the input and add the result to the guess database
 
-Return result and number of attempts, if the guess matches the game number, will add time.
+Return result and number of attempts, if the guess matches the game number, will add time to guess.
 
 * Require Authentication: true
 * Request
