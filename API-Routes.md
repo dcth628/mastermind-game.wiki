@@ -442,7 +442,7 @@ Get all scores with descending order
 
 ### Get all games
 
-Return all games with associated guesses
+Return all games with associated current user
 
 * Require Authentication: true
 * Request
@@ -457,7 +457,20 @@ Return all games with associated guesses
   * Body:
     ```json
     {
-      
+      [
+         {
+             "id": 6,
+             "userId": 7,
+             "number": "4207",
+             "difficulty": 1
+         },
+         {
+             "id": 7,
+             "userId": 7,
+             "number": "5516",
+             "difficulty": 1
+         },
+      [
     }
     ```
 
@@ -478,7 +491,22 @@ Return the shortest guess time.
   * Body:
     ```json
     {
-      
+      [
+         {
+             "time": 600,
+             "location": 4,
+             "digit": 4,
+             "Player": "johnnysmith",
+             "id": 1
+         },
+         {
+             "time": 600,
+             "location": 4,
+             "digit": 4,
+             "Player": "johnnysmith",
+             "id": 2
+         }
+      ]
     }
     ```
 
@@ -501,7 +529,29 @@ Return the fastest guess round.
   * Body:
     ```json
     {
-      
+      [
+         {
+            "gameId": 45,
+            "round": 9,
+            "time": null,
+            "player": "johnnysmith",
+            "id": 1
+         },
+         {
+            "gameId": 52,
+            "round": 9,
+            "time": null,
+            "player": "johnnysmith",
+            "id": 4
+         },
+         {
+            "gameId": 56,
+            "round": 5,
+            "time": null,
+            "player": "johnnysmith",
+            "id": 10
+         }
+       ]
     }
     ```
 
