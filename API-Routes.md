@@ -298,7 +298,7 @@ Return all the guesses for the current game
        {
           "id": 2,
           "gameId": 1,
-          "number": 0712,
+          "number": `0712`,
           "location": 1,
           "digit": 2,
           "round": 9,
