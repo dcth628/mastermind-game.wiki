@@ -513,3 +513,111 @@ Return the fastest guess round.
     }
     ```
 
+### Get Guess History from gameId
+
+Return the guess history from one game
+
+* Require Authentication: false
+* Request
+  * Method: GET
+  * URL: /api/games/gameId/guess
+  * Body: none
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    ```json
+    {
+      [
+         {
+             "gameId": 33,
+             "number": "5403",
+             "location": 0,
+             "digit": 2,
+             "round": 1,
+             "time": null
+         },
+         {
+             "gameId": 33,
+             "number": "5403",
+             "location": 0,
+             "digit": 2,
+             "round": 2,
+             "time": null
+         },
+
+      ]
+    }
+    ```
+
+### Update Current Game when Win
+
+Return the current game with solved
+
+* Require Authentication: false
+* Request
+  * Method: GET
+  * URL: /api/games/win
+  * Body: 
+    ```json
+    {
+          "id": 3,
+          "solve": true,
+    }
+    ```
+           
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    ```json
+    {
+         {
+             "id": 6,
+             "userId": 7,
+             "number": "4207",
+             "difficulty": 1,
+            "solve": ture
+         },
+    }
+    ```
+
+
+### Update Current Game when Win
+
+Return the current game with solved
+
+* Require Authentication: false
+* Request
+  * Method: GET
+  * URL: /api/games/win
+  * Body: 
+    ```json
+    {
+          "id": 51,
+          "time": 560,
+    }
+    ```
+
+* Successful Response
+  * Status Code: 200
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+    ```json
+    {
+      [
+         {
+             "gameId": 33,
+             "number": "5403",
+             "location": 0,
+             "digit": 2,
+             "round": 1,
+             "time": 560
+         },
+    }
+    ```
